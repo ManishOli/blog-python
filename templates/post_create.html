@@ -1,0 +1,9 @@
+{%extends "base.html" %}
+
+{% block content %}
+<form action="" method="post" class="post-form">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="submit" class="btn btn-sucess">Save</button>
+</form>
+{% endblock content %}
